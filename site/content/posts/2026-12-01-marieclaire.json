@@ -1,0 +1,34 @@
+{
+  "draft": false,
+  "category": "Celebrity",
+  "credits": [
+    {
+      "role": "Photographer",
+      "name": "Lee so jeong"
+    },
+    {
+      "role": "Editor",
+      "name": "An yu jin"
+    },
+    {
+      "role": "Hair",
+      "name": "Kwon do yeon"
+    },
+    {
+      "role": "Makeup",
+      "name": "Jeong Yun Mi"
+    },
+    {
+      "role": "Celebrity",
+      "name": "Young hoon (The boyz)"
+    }
+  ],
+  "date": "2026-12-02",
+  "cover": "/images/uploads/img_1622-261202-134339-v4ps.jpg",
+  "title": "Marieclaire",
+  "images": [
+    "/images/uploads/img_1625-261202-134437-2h1g.jpg",
+    "/images/uploads/img_1623-261202-134450-jbut.jpg",
+    "/images/uploads/img_1630-261202-134524-n4cr.jpg"
+  ]
+}
