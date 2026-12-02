@@ -1,0 +1,33 @@
+{
+  "draft": false,
+  "category": "Fashion",
+  "credits": [
+    {
+      "role": "Fashion Editor",
+      "name": "Lim ju won"
+    },
+    {
+      "role": "Photographer",
+      "name": "Lee so jeong"
+    },
+    {
+      "role": "Hair",
+      "name": "Kwon do yeon"
+    },
+    {
+      "role": "Makeup",
+      "name": "Jeong Yun Mi"
+    },
+    {
+      "role": "Model",
+      "name": "Su a"
+    }
+  ],
+  "cover": "/images/uploads/img_1252-261202-134744-6huy.jpg",
+  "title": "Allure",
+  "date": "2026-12-01",
+  "images": [
+    "/images/uploads/img_1243-261202-134831-q4do.jpg",
+    "/images/uploads/img_1247-261202-134851-yfoh.jpg"
+  ]
+}
