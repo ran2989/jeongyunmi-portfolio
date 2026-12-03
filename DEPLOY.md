@@ -53,6 +53,10 @@ Netlify Deploys에 `Build blocked: Unrecognized Git contributor`가 뜨면, 비�
 급할 때는 저장소 주인 계정으로 아무 변경이나 하나 올리면, 그 배포에 그때까지의 게시물이 모두 반영됩니다.
 배포 1번에 크레딧 15가 듭니다.
 
+Deploys에 `Canceled build due to no content change`가 뜨는데 게시물을 새로 올린 경우라면,
+`netlify.toml`의 `ignore` 규칙이 빌드 캐시가 없을 때 커밋을 자기 자신과 비교해 건너뛴 것입니다(2026-12 수정됨).
+Netlify Deploys → Trigger deploy → **Clear cache and deploy project**로 다시 배포하면 반영됩니다.
+
 ## 전체 내용 내보내기 (백업·이관)
 
 `node scripts/export-content.mjs` 를 실행하면 `export/` 폴더에 게시물·크레딧·사진 목록·사이트 설정이
