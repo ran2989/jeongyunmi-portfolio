@@ -1,0 +1,29 @@
+{
+  "draft": false,
+  "category": "Fashion",
+  "credits": [
+    {
+      "role": "Editor",
+      "name": "Kim so jeong"
+    },
+    {
+      "role": "Photographer",
+      "name": "Lee hyo jin"
+    },
+    {
+      "role": "Hair",
+      "name": "Lee bong ju"
+    },
+    {
+      "role": "Makeup",
+      "name": "Jeong Yun Mi"
+    }
+  ],
+  "cover": "/images/uploads/img_1655-261217-114125-z17y.jpg",
+  "images": [
+    "/images/uploads/img_1656-261217-114145-kin4.jpg",
+    "/images/uploads/01-0224-261217-114222-y5cu.jpg"
+  ],
+  "title": "Noblesse",
+  "date": "2026-12-01"
+}
